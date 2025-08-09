@@ -1,1 +1,12 @@
 **/node_modules/
+
+# Environment files (ignore at all depths)
+.env
+**/.env
+**/.env.*
+
+# Build outputs
+extension/build/
+
+# OS junk
+.DS_Store
